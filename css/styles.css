@@ -1,0 +1,13 @@
+h1 {
+    color:rgb(47, 158, 43);
+    font-size:24px;
+    font-family:Arial, sans-serif;
+}
+body {
+    background-color: #ccd8df;
+  
+    text-align: center  ;
+}   
+ul {
+   list-style-type:none; 
+}
